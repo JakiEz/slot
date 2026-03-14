@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Slot Machine</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="machine">
+    <div class="marquee">🎰 LUCKY SLOTS 🎰</div>
+
+    <div class="credits-bar">
+      <div class="credits-box">
+        <span class="credits-label">CREDITS</span>
+        <span class="credits-value" id="credits">100</span>
+      </div>
+      <div class="credits-box">
+        <span class="credits-label">BET</span>
+        <div class="bet-controls">
+          <button class="bet-btn" onclick="changeBet(-1)">−</button>
+          <span class="credits-value" id="bet">5</span>
+          <button class="bet-btn" onclick="changeBet(1)">+</button>
+        </div>
+      </div>
+      <div class="credits-box">
+        <span class="credits-label">WIN</span>
+        <span class="credits-value" id="win-display">0</span>
+      </div>
+    </div>
+
+    <div class="reels-frame">
+      <div class="reel-container">
+        <div class="reel-window">
+          <div class="reel" id="reel0"></div>
+        </div>
+        <div class="reel-window">
+          <div class="reel" id="reel1"></div>
+        </div>
+        <div class="reel-window">
+          <div class="reel" id="reel2"></div>
+        </div>
+      </div>
+      <div class="payline-bar"></div>
+    </div>
+
+    <div class="message-area" id="message"></div>
+
+    <button class="spin-btn" id="spinBtn" onclick="spin()">
+      <span>SPIN</span>
+    </button>
+
+    <div class="paytable">
+      <div class="pt-title">— PAYTABLE —</div>
+      <div class="pt-row"><span>7️⃣ 7️⃣ 7️⃣</span><span class="pt-pay">×20 JACKPOT</span></div>
+      <div class="pt-row"><span>BAR BAR BAR</span><span class="pt-pay">×10</span></div>
+      <div class="pt-row"><span>🍒 🍒 🍒</span><span class="pt-pay">×5</span></div>
+      <div class="pt-row"><span>🍋 🍋 🍋</span><span class="pt-pay">×3</span></div>
+      <div class="pt-row"><span>Any two match</span><span class="pt-pay">×1</span></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
